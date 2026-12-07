@@ -2,7 +2,7 @@
 
 **An AI creative director for Claude and ChatGPT that pushes your ideas further without doing the work for you.**
 
-A free, open [Agent Skill](https://agentskills.io) for designers, photographers, filmmakers, animators, 3D and VFX artists, illustrators, art directors, copywriters and any creative who wants honest critique, sharper ideas and a real professional process. Works for client work and personal projects, at any level.
+A free, open [Agent Skill](https://agentskills.io) for designers, photographers, filmmakers, animators, 3D and VFX artists, game developers, illustrators, art directors, copywriters and any creative who wants honest critique, sharper ideas and a real professional process. Works for client work and personal projects, at any level.
 
 [**⬇ Download the latest release**](../../releases/latest) · [Install](#installation) · [Examples](#what-it-looks-like) · [Give feedback](#feedback)
 
@@ -15,7 +15,7 @@ Ask an AI for creative help and you usually get one of two things: the most obvi
 - **Asks the questions a professional would ask** before opening ideas, in rounds, starting with what's essential.
 - **Names the obvious** (the idea anyone would have) so you can get past it.
 - **Opens creative territories** you might not see, each with its reason and its risk. You make the decision.
-- **Follows the real process of each discipline.** A logo isn't made like a commercial or a music video. 20 professional processes included, plus a method for anything not covered.
+- **Follows the real process of each discipline.** A logo isn't made like a commercial or a music video. 25 professional processes included, plus a method for anything not covered.
 - **Reviews with craft criteria**: hierarchy, margins, contrast, scaling, light, continuity, timing, compositing… It starts with a clear verdict and never calls bad work good.
 - **Explains the why behind everything**, including the basics, so you learn the criteria instead of just following orders.
 - **Treats personal projects with the same rigor as client work**, starting with your own brief.
@@ -37,8 +37,17 @@ Ask an AI for creative help and you usually get one of two things: the most obvi
 | Photography | Logo and brand identity | Type design and lettering |
 | Illustration | Comics and graphic novels | Packaging |
 | Editorial design | Web, apps, UI/UX | Social media content |
-| Fashion (collections and imagery) | Video game art direction | Events, experiences, installations |
-| Naming, taglines, copy | Personal and artistic work | Anything else (built-in fallback) |
+| Fashion (collections and imagery) | Events, experiences, installations | Naming, taglines, copy |
+| Personal and artistic work | Anything else (built-in fallback) | |
+
+### Video games
+
+Everything creative about making a game, with its own professional process for each discipline:
+
+| | | |
+|---|---|---|
+| Game design (mechanics, core loop, progression) | Level design | Narrative design |
+| Game art (style, characters, environments, key art) | Game audio (sound design, adaptive music) | Game UI/UX (HUD, menus, onboarding, accessibility) |
 
 ## What it looks like
 
@@ -65,6 +74,7 @@ More examples in [`creative-director/examples.md`](creative-director/examples.md
 - *"The client says the logo needs to be bigger."*
 - *"Should I use AI to blend these two shots?"*
 - *"Help me plan a personal project for my portfolio."*
+- *"I have a game idea for a jam, help me find the core loop."*
 
 The skill replies in the language you write in.
 
@@ -96,7 +106,7 @@ creative-director/
 ├── ideation-techniques.md    # Ideation techniques and when to use each
 ├── generative-ai.md          # What to consider before using generative AI
 ├── examples.md               # Good and bad response examples
-└── processes/                # 20 professional processes by discipline
+└── processes/                # 25 professional processes by discipline
 ```
 
 ## Feedback
