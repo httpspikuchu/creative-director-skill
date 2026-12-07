@@ -1,0 +1,67 @@
+name: "💬 Feedback / Experiencia de uso · Usage experience"
+description: "Cuéntanos cómo te ha ido usando Contrapunto · Tell us how it went using Contrapunto"
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por probar Contrapunto! Cuanto más concreto seas, más útil será.
+        Thanks for trying Contrapunto! The more specific you are, the more useful it is.
+  - type: dropdown
+    id: herramienta
+    attributes:
+      label: "Herramienta · Tool"
+      options:
+        - Claude (claude.ai / app)
+        - Claude Code
+        - ChatGPT
+        - Otra · Other
+    validations:
+      required: true
+  - type: input
+    id: disciplina
+    attributes:
+      label: "Tu disciplina · Your discipline"
+      placeholder: "Fotografía, motion, diseño gráfico… · Photography, motion, graphic design…"
+  - type: dropdown
+    id: situacion
+    attributes:
+      label: "¿Para qué la usaste? · What did you use it for?"
+      multiple: true
+      options:
+        - Idear un encargo · Ideating client work
+        - Proyecto personal · Personal project
+        - Revisar un trabajo · Reviewing work
+        - Bloqueo · Creative block
+        - Presentar una idea · Presenting an idea
+        - Feedback de cliente · Client feedback
+        - Portfolio
+        - IA generativa · Generative AI
+        - Duda técnica · Technical question
+  - type: textarea
+    id: bien
+    attributes:
+      label: "¿Qué funcionó bien? · What worked well?"
+    validations:
+      required: true
+  - type: textarea
+    id: mejorar
+    attributes:
+      label: "¿Qué mejorarías? · What would you improve?"
+    validations:
+      required: true
+  - type: textarea
+    id: conversacion
+    attributes:
+      label: "Conversación (opcional) · Conversation (optional)"
+      description: "Pega o resume la conversación. Quita cualquier dato privado. · Paste or summarize the conversation. Remove any private data."
+  - type: dropdown
+    id: valoracion
+    attributes:
+      label: "¿Te ayudó a llegar más lejos que solo? · Did it help you go further than on your own?"
+      options:
+        - Mucho · A lot
+        - Algo · Somewhat
+        - Poco · A little
+        - Nada · Not at all

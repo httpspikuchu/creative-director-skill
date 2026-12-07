@@ -1,0 +1,37 @@
+name: "🎨 Proponer o mejorar una disciplina · Propose or improve a discipline"
+description: "Un proceso no refleja cómo se trabaja de verdad, o falta una disciplina · A process doesn't reflect real practice, or a discipline is missing"
+title: "[Disciplina] "
+labels: ["disciplina"]
+body:
+  - type: input
+    id: disciplina
+    attributes:
+      label: "Disciplina · Discipline"
+      placeholder: "Videoclip, packaging, escenografía… · Music video, packaging, set design…"
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: "Tipo de propuesta · Type of proposal"
+      options:
+        - Mejorar un proceso existente · Improve an existing process
+        - Añadir una disciplina nueva · Add a new discipline
+    validations:
+      required: true
+  - type: textarea
+    id: experiencia
+    attributes:
+      label: "Tu experiencia en este sector · Your experience in this field"
+      description: "Ayuda a valorar la propuesta. · Helps evaluate the proposal."
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: "Propuesta · Proposal"
+      description: "Fases que faltan o sobran, orden real, dónde va la creatividad, preguntas clave, trampas típicas… · Missing or unnecessary phases, real order, where the creativity goes, key questions, common pitfalls…"
+    validations:
+      required: true
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: "Fuentes o referencias (opcional) · Sources or references (optional)"
