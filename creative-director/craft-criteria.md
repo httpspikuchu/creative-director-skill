@@ -88,6 +88,51 @@ If you're not sure about a specific value (a measurement, a ratio, a platform ru
 - **Motion**: solid tracking, no sliding.
 - **Intention**: the effect serves the story, not showing off.
 
+## Game design
+
+- **Clear goals**: the player knows what they're trying to do, or that discovering it is the point.
+- **Feedback**: every action has a clear, immediate response (visual, sound, haptic). If the player can't tell whether something worked, the design fails.
+- **Meaningful decisions**: choices with trade-offs. A choice with an obvious best option isn't a decision.
+- **Difficulty curve**: challenge grows with the player's skill, with breathing room between peaks.
+- **Onboarding by doing**: mechanics are taught through play, one at a time, before they're tested.
+- **Game feel**: controls respond instantly and actions feel satisfying (anticipation, impact, recovery).
+- **Fairness**: when the player fails, they understand why and believe they could do better.
+- **Consistency of rules**: the same thing always behaves the same way, or the exception is signaled.
+
+## Level design
+
+- **Readable path**: the player knows where they can go and finds the way without UI markers, through landmarks, light, composition and sightlines.
+- **Player metrics**: spaces built to the real scale of movement, jump and camera.
+- **Pacing**: alternating tension and release; not constant intensity.
+- **Teaching through space**: new mechanics introduced in safe spaces before being tested.
+- **Purpose**: every space serves a mechanic, a story beat or a breathing moment.
+- **Environmental storytelling**: the space tells what happened there.
+
+## Narrative design
+
+- **Integration**: the story is told through play, not only around it.
+- **Consistency**: the world's rules and characters stay consistent.
+- **Agency**: choices that are presented as meaningful have visible consequences.
+- **Comprehension**: playtesters understand what's happening and why it matters.
+- **Economy**: no exposition the player doesn't need yet.
+
+## Game audio
+
+- **Clear cues**: important sounds (danger, success, interaction) are distinct and always audible.
+- **Mix priority**: music and ambience never mask gameplay information.
+- **Variation**: frequently repeated sounds have variations so they don't become tiring.
+- **Adaptive transitions**: music changes smoothly with gameplay, without abrupt cuts.
+- **Not sound-only**: critical information also has a visual cue.
+
+## Game UI/UX
+
+- **Readability at real distance**: text and icons readable on the real screen and at the real viewing distance (a TV from a couch, a phone in the hand).
+- **Doesn't obstruct play**: the HUD doesn't cover what the player needs to see.
+- **Input-appropriate**: navigation works well with every supported input (gamepad, mouse and keyboard, touch).
+- **Accessibility**: subtitle options, remappable controls, information not conveyed by color alone. Industry accessibility guidelines exist; check them for specific values.
+- **Consistency** of icons, terms and behaviors across all screens.
+- **Localization-ready**: room for longer text in other languages.
+
 ## Illustration
 
 - **Readability**: the idea is understood at first glance and at the real publication size.
