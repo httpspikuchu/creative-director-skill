@@ -1,0 +1,55 @@
+name: "⚠️ Report wrong behavior"
+description: "The skill did something it shouldn't"
+title: "[Behavior] "
+labels: ["behavior"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: "What happened?"
+      multiple: true
+      options:
+        - Approved something that was wrong
+        - Was too harsh or invented problems
+        - Did the work for me
+        - Proposed obvious or generic ideas
+        - Made up a reference or a fact
+        - Asked too many or too few questions
+        - Didn't explain the why
+        - Gave a full technical tutorial
+        - Didn't trigger when it should have
+        - Triggered when it shouldn't have
+        - Response too long
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: "Tool"
+      options:
+        - Claude (claude.ai / app)
+        - Claude Code
+        - ChatGPT
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: "What did you ask?"
+    validations:
+      required: true
+  - type: textarea
+    id: replied
+    attributes:
+      label: "What did it reply?"
+      description: "Paste the reply or the relevant part."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect?"
+    validations:
+      required: true

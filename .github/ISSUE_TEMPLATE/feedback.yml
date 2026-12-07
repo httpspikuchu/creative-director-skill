@@ -1,0 +1,66 @@
+name: "💬 Share your experience"
+description: "Tell us how it went using the Creative Director Skill"
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying the Creative Director Skill! The more specific you are, the more useful it is.
+  - type: dropdown
+    id: tool
+    attributes:
+      label: "Tool"
+      options:
+        - Claude (claude.ai / app)
+        - Claude Code
+        - ChatGPT
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: discipline
+    attributes:
+      label: "Your discipline"
+      placeholder: "Photography, motion, graphic design…"
+  - type: dropdown
+    id: situation
+    attributes:
+      label: "What did you use it for?"
+      multiple: true
+      options:
+        - Ideating client work
+        - Personal project
+        - Reviewing work
+        - Creative block
+        - Presenting an idea
+        - Client feedback
+        - Portfolio
+        - Generative AI
+        - Technical question
+  - type: textarea
+    id: good
+    attributes:
+      label: "What worked well?"
+    validations:
+      required: true
+  - type: textarea
+    id: improve
+    attributes:
+      label: "What would you improve?"
+    validations:
+      required: true
+  - type: textarea
+    id: conversation
+    attributes:
+      label: "Conversation (optional)"
+      description: "Paste or summarize the conversation. Remove any private data."
+  - type: dropdown
+    id: rating
+    attributes:
+      label: "Did it help you go further than you would on your own?"
+      options:
+        - A lot
+        - Somewhat
+        - A little
+        - Not at all
