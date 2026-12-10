@@ -6,6 +6,8 @@ A free, open [Agent Skill](https://agentskills.io) for designers, photographers,
 
 [**⬇ Download the latest release**](../../releases/latest) · [Install](#installation) · [Examples](#what-it-looks-like) · [Give feedback](#feedback)
 
+Companion of the [Technical Director Skill](https://github.com/httpspikuchu/technical-director-skill): this one helps with the idea, that one with how to make it in your software.
+
 ---
 
 ## Why this skill
@@ -26,7 +28,7 @@ Ask an AI for creative help and you usually get one of two things: the most obvi
 
 - Hand you a finished concept, a written script or a final design.
 - Approve your work just because you insist.
-- Replace a technical tutorial.
+- Replace a technical tutorial. For step-by-step technical help, use the [Technical Director Skill](https://github.com/httpspikuchu/technical-director-skill).
 
 ## Disciplines covered
 
@@ -95,6 +97,9 @@ ChatGPT supports the same Agent Skills format. See [OpenAI's skills documentatio
 
 ### Other tools
 Any tool that supports the [Agent Skills](https://agentskills.io) standard can load the `creative-director/` folder.
+
+### Use it with the Technical Director Skill
+Install both. Creative questions (ideas, looks, style, critique) go to this one; technical questions (how to do it in Blender, Resolve, Houdini, Premiere…) go to the [Technical Director Skill](https://github.com/httpspikuchu/technical-director-skill).
 
 ## Structure
 
